@@ -1,0 +1,195 @@
+{
+ "rhr": {
+  "signal": "rhr",
+  "label": "Resting heart rate",
+  "unit": "bpm",
+  "worse": "higher",
+  "status": "no early postpartum data",
+  "reference": {
+   "median": 52.6,
+   "p10": 51.42,
+   "p90": 55.7,
+   "n_nights": 47,
+   "kind": "provisional (end of record)",
+   "median_se": 0.0,
+   "q25": 52.0,
+   "q75": 53.6,
+   "sigma": 1.6699180647678504,
+   "usual_low": 52.0,
+   "usual_high": 53.6
+  },
+  "start_day": null,
+  "start_level": null,
+  "model": null,
+  "asymptote": null,
+  "asymptote_ci": null,
+  "half_time_weeks": null,
+  "half_time_ci": null,
+  "current_level": null,
+  "current_week": null,
+  "score_pct": null,
+  "position": null,
+  "fit_quality": null,
+  "stage": null,
+  "peer_path": null,
+  "flagged_days": [],
+  "notes": [
+   "Reference is provisional: taken from the last 8 weeks of the record, not from before pregnancy. If she has not recovered by then, the recovery index will overstate her recovery.",
+   "No usable nights in the first 4 weeks after birth; starting point unknown."
+  ]
+ },
+ "sleep": {
+  "signal": "sleep",
+  "label": "Total sleep time",
+  "unit": "min",
+  "worse": "lower",
+  "status": "no early postpartum data",
+  "reference": {
+   "median": 400.6,
+   "p10": 346.4,
+   "p90": 429.64,
+   "n_nights": 47,
+   "kind": "provisional (end of record)",
+   "median_se": 0.0,
+   "q25": 378.5,
+   "q75": 419.45,
+   "sigma": 32.47756535310184,
+   "usual_low": 378.5,
+   "usual_high": 419.45
+  },
+  "start_day": null,
+  "start_level": null,
+  "model": null,
+  "asymptote": null,
+  "asymptote_ci": null,
+  "half_time_weeks": null,
+  "half_time_ci": null,
+  "current_level": null,
+  "current_week": null,
+  "score_pct": null,
+  "position": null,
+  "fit_quality": null,
+  "stage": null,
+  "peer_path": null,
+  "flagged_days": [],
+  "notes": [
+   "Reference is provisional: taken from the last 8 weeks of the record, not from before pregnancy. If she has not recovered by then, the recovery index will overstate her recovery.",
+   "No usable nights in the first 4 weeks after birth; starting point unknown."
+  ]
+ },
+ "waso": {
+  "signal": "waso",
+  "label": "Minutes awake after sleep onset",
+  "unit": "min",
+  "worse": "higher",
+  "status": "no early postpartum data",
+  "reference": {
+   "median": 33.5,
+   "p10": 21.3,
+   "p90": 55.17999999999999,
+   "n_nights": 47,
+   "kind": "provisional (end of record)",
+   "median_se": 0.0,
+   "q25": 25.4,
+   "q75": 42.5,
+   "sigma": 13.218884120171671,
+   "usual_low": 25.4,
+   "usual_high": 42.5
+  },
+  "start_day": null,
+  "start_level": null,
+  "model": null,
+  "asymptote": null,
+  "asymptote_ci": null,
+  "half_time_weeks": null,
+  "half_time_ci": null,
+  "current_level": null,
+  "current_week": null,
+  "score_pct": null,
+  "position": null,
+  "fit_quality": null,
+  "stage": null,
+  "peer_path": null,
+  "flagged_days": [],
+  "notes": [
+   "Reference is provisional: taken from the last 8 weeks of the record, not from before pregnancy. If she has not recovered by then, the recovery index will overstate her recovery.",
+   "No usable nights in the first 4 weeks after birth; starting point unknown."
+  ]
+ },
+ "steps": {
+  "signal": "steps",
+  "label": "Daily steps",
+  "unit": "steps",
+  "worse": "lower",
+  "status": "ok",
+  "reference": {
+   "median": 9974.0,
+   "p10": 4811.2,
+   "p90": 17102.800000000007,
+   "n_nights": 365,
+   "kind": "own pre-pregnancy (12 months)",
+   "median_se": 0.0,
+   "q25": 6829.0,
+   "q75": 12906.0,
+   "sigma": 4795.786188060868,
+   "usual_low": 6829.0,
+   "usual_high": 12906.0
+  },
+  "start_day": 0,
+  "start_level": 5037.06517738433,
+  "model": "returns to pre-pregnancy reference",
+  "asymptote": 9974.0,
+  "asymptote_ci": [
+   9974.0,
+   9974.0
+  ],
+  "half_time_weeks": 34.48099584512994,
+  "half_time_ci": [
+   14.950401796517893,
+   141.75332842312199
+  ],
+  "current_level": 8557.0,
+  "current_week": 52.0,
+  "score_pct": 100.0,
+  "position": "inside her usual range",
+  "fit_quality": {
+   "residual_sd": 2848.0748753412518,
+   "expected_sd": 4795.786188060868,
+   "ratio": 0.5938702777099504,
+   "n_days": 362
+  },
+  "stage": {
+   "label": "no published range for this week",
+   "expected_median": null,
+   "expected_iqr": null,
+   "unit": "steps",
+   "her_deviation": -1417.0,
+   "claim_id": null,
+   "claim": null,
+   "citation": null,
+   "doi": null,
+   "caveat": "None of the extracted papers reports this signal at this postpartum week."
+  },
+  "peer_path": null,
+  "flagged_days": [],
+  "notes": []
+ },
+ "recovery_index": {
+  "value": 100.0,
+  "signal": null,
+  "parts": {
+   "steps": 100.0
+  },
+  "left_out": [
+   "Resting heart rate",
+   "Total sleep time",
+   "Minutes awake after sleep onset"
+  ],
+  "gap_start": {
+   "steps": 0.39778181268858626
+  },
+  "gap_now": {
+   "steps": 0.0
+  }
+ }
+}

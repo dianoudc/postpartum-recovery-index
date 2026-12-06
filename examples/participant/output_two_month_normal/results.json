@@ -1,0 +1,266 @@
+{
+ "rhr": {
+  "signal": "rhr",
+  "label": "Resting heart rate",
+  "unit": "bpm",
+  "worse": "higher",
+  "status": "ok",
+  "reference": {
+   "median": 54.0,
+   "p10": 50.0,
+   "p90": 59.0,
+   "n_nights": 66,
+   "kind": "own pre-pregnancy (2 months)",
+   "median_se": 0.0,
+   "q25": 52.0,
+   "q75": 57.0,
+   "sigma": 3.5115099492781896,
+   "usual_low": 52.0,
+   "usual_high": 57.0
+  },
+  "start_day": 37,
+  "start_level": 49.759016900280486,
+  "model": "returns to pre-pregnancy reference",
+  "asymptote": 54.0,
+  "asymptote_ci": [
+   54.0,
+   54.0
+  ],
+  "half_time_weeks": 12.365583415344778,
+  "half_time_ci": [
+   7.638149674052429,
+   20.011166031357366
+  ],
+  "current_level": 52.0,
+  "current_week": 52.0,
+  "score_pct": null,
+  "position": "inside her usual range",
+  "fit_quality": {
+   "residual_sd": 1.9997739954161222,
+   "expected_sd": 3.5115099492781896,
+   "ratio": 0.5694911944723913,
+   "n_days": 201
+  },
+  "stage": {
+   "label": "no published range for this week",
+   "expected_median": null,
+   "expected_iqr": null,
+   "unit": "bpm",
+   "her_deviation": -2.0,
+   "claim_id": null,
+   "claim": null,
+   "citation": null,
+   "doi": null,
+   "caveat": "None of the extracted papers reports this signal at this postpartum week."
+  },
+  "peer_path": null,
+  "flagged_days": [
+   "2026-03-04",
+   "2026-05-10"
+  ],
+  "notes": [
+   "She started within or better than her reference on this signal; there is no gap to recover."
+  ]
+ },
+ "sleep": {
+  "signal": "sleep",
+  "label": "Total sleep time",
+  "unit": "min",
+  "worse": "lower",
+  "status": "ok",
+  "reference": {
+   "median": 425.0,
+   "p10": 332.25,
+   "p90": 496.0,
+   "n_nights": 66,
+   "kind": "own pre-pregnancy (2 months)",
+   "median_se": 0.0,
+   "q25": 379.5,
+   "q75": 460.375,
+   "sigma": 63.889972688255945,
+   "usual_low": 379.5,
+   "usual_high": 460.375
+  },
+  "start_day": 37,
+  "start_level": 409.5567978705619,
+  "model": "returns to pre-pregnancy reference",
+  "asymptote": 425.0,
+  "asymptote_ci": [
+   425.0,
+   425.0
+  ],
+  "half_time_weeks": 259.9999999999997,
+  "half_time_ci": [
+   3.926410047578476,
+   259.9999999999997
+  ],
+  "current_level": 402.75,
+  "current_week": 52.0,
+  "score_pct": null,
+  "position": "inside her usual range",
+  "fit_quality": {
+   "residual_sd": 37.81379877645385,
+   "expected_sd": 63.889972688255945,
+   "ratio": 0.5918581145896258,
+   "n_days": 206
+  },
+  "stage": {
+   "label": "no published range for this week",
+   "expected_median": null,
+   "expected_iqr": null,
+   "unit": "min",
+   "her_deviation": -22.25,
+   "claim_id": null,
+   "claim": null,
+   "citation": null,
+   "doi": null,
+   "caveat": "None of the extracted papers reports this signal at this postpartum week."
+  },
+  "peer_path": null,
+  "flagged_days": [],
+  "notes": [
+   "Half-time longer than a year: the record does not show a clear return yet."
+  ]
+ },
+ "waso": {
+  "signal": "waso",
+  "label": "Minutes awake after sleep onset",
+  "unit": "min",
+  "worse": "higher",
+  "status": "ok",
+  "reference": {
+   "median": 12.25,
+   "p10": 6.5,
+   "p90": 103.75,
+   "n_nights": 66,
+   "kind": "own pre-pregnancy (2 months)",
+   "median_se": 0.0,
+   "q25": 8.625,
+   "q75": 25.625,
+   "sigma": 37.943815840811546,
+   "usual_low": 8.625,
+   "usual_high": 25.625
+  },
+  "start_day": 37,
+  "start_level": 80.92492163273741,
+  "model": "settles at a new level",
+  "asymptote": 33.470475897062556,
+  "asymptote_ci": [
+   26.69763032864389,
+   38.336227395796875
+  ],
+  "half_time_weeks": 6.145691374811054,
+  "half_time_ci": [
+   2.44927074075226,
+   13.57260451618363
+  ],
+  "current_level": 34.6,
+  "current_week": 52.0,
+  "score_pct": 83.77032058091231,
+  "position": "outside her usual range (worse side)",
+  "fit_quality": {
+   "residual_sd": 21.486243713673293,
+   "expected_sd": 37.943815840811546,
+   "ratio": 0.5662647057906905,
+   "n_days": 206
+  },
+  "stage": {
+   "label": "no published range for this week",
+   "expected_median": null,
+   "expected_iqr": null,
+   "unit": "min",
+   "her_deviation": 22.35,
+   "claim_id": null,
+   "claim": null,
+   "citation": null,
+   "doi": null,
+   "caveat": "None of the extracted papers reports this signal at this postpartum week."
+  },
+  "peer_path": null,
+  "flagged_days": [
+   "2026-03-04"
+  ],
+  "notes": []
+ },
+ "steps": {
+  "signal": "steps",
+  "label": "Daily steps",
+  "unit": "steps",
+  "worse": "lower",
+  "status": "ok",
+  "reference": {
+   "median": 9974.0,
+   "p10": 4811.2,
+   "p90": 17102.800000000007,
+   "n_nights": 365,
+   "kind": "own pre-pregnancy (12 months)",
+   "median_se": 0.0,
+   "q25": 6829.0,
+   "q75": 12906.0,
+   "sigma": 4795.786188060868,
+   "usual_low": 6829.0,
+   "usual_high": 12906.0
+  },
+  "start_day": 0,
+  "start_level": 5037.06517738433,
+  "model": "returns to pre-pregnancy reference",
+  "asymptote": 9974.0,
+  "asymptote_ci": [
+   9974.0,
+   9974.0
+  ],
+  "half_time_weeks": 34.48099584512994,
+  "half_time_ci": [
+   17.630860641339424,
+   121.54468345161538
+  ],
+  "current_level": 8557.0,
+  "current_week": 52.0,
+  "score_pct": 100.0,
+  "position": "inside her usual range",
+  "fit_quality": {
+   "residual_sd": 2848.0748753412518,
+   "expected_sd": 4795.786188060868,
+   "ratio": 0.5938702777099504,
+   "n_days": 362
+  },
+  "stage": {
+   "label": "no published range for this week",
+   "expected_median": null,
+   "expected_iqr": null,
+   "unit": "steps",
+   "her_deviation": -1417.0,
+   "claim_id": null,
+   "claim": null,
+   "citation": null,
+   "doi": null,
+   "caveat": "None of the extracted papers reports this signal at this postpartum week."
+  },
+  "peer_path": null,
+  "flagged_days": [],
+  "notes": []
+ },
+ "recovery_index": {
+  "value": 85.11922998664933,
+  "signal": "Minutes awake after sleep onset",
+  "parts": {
+   "rhr": 100.0,
+   "sleep": 100.0,
+   "waso": 83.77032058091231,
+   "steps": 100.0
+  },
+  "left_out": [],
+  "gap_start": {
+   "rhr": 0.0,
+   "sleep": 0.0,
+   "waso": 4.388211428386045,
+   "steps": 0.39778181268858626
+  },
+  "gap_now": {
+   "rhr": 0.0,
+   "sleep": 0.0,
+   "waso": 0.7121926470588236,
+   "steps": 0.0
+  }
+ }
+}

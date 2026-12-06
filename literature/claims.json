@@ -1,0 +1,419 @@
+[
+ {
+  "id": "C01",
+  "source": "mishra2024_awhs",
+  "signal": "rhr",
+  "window_weeks": [
+   0,
+   12
+  ],
+  "use": "stage",
+  "claim": "Over weeks 0-12 after birth, resting heart rate is lower than before pregnancy: median difference -3.0 bpm (IQR -6.0 to 0.0).",
+  "structured": {
+   "quantity": "postpartum minus pre-pregnancy",
+   "median": -3.0,
+   "q1": -6.0,
+   "q3": 0.0,
+   "unit": "bpm"
+  },
+  "quote": "The RHR and WHR are significantly lower postpartum than pre-pregnancy (RHR median 3.0 BPM lower, IQR -6 to 0)"
+ },
+ {
+  "id": "C02",
+  "source": "mishra2024_awhs",
+  "signal": "hrv",
+  "window_weeks": [
+   0,
+   12
+  ],
+  "use": "stage",
+  "claim": "Over weeks 0-12 after birth, HRV is slightly higher than before pregnancy: median difference +2.0 ms (IQR -1.9 to 6.9).",
+  "structured": {
+   "quantity": "postpartum minus pre-pregnancy",
+   "median": 2.0,
+   "q1": -1.9,
+   "q3": 6.9,
+   "unit": "ms"
+  },
+  "quote": "is higher postpartum than pre-pregnancy (HRV median 2.0 milliseconds higher, IQR -1.9 to 6.9 milliseconds)"
+ },
+ {
+  "id": "C03",
+  "source": "mishra2024_awhs",
+  "signal": "sleep",
+  "window_weeks": [
+   0,
+   12
+  ],
+  "use": "stage",
+  "claim": "Over weeks 0-12 after birth, total sleep is shorter than before pregnancy: median difference -0.9 h (IQR -1.5 to -0.4).",
+  "structured": {
+   "quantity": "postpartum minus pre-pregnancy",
+   "median": -54.0,
+   "q1": -90.0,
+   "q3": -24.0,
+   "unit": "min",
+   "source_unit": "h",
+   "source_values": [
+    -0.9,
+    -1.5,
+    -0.4
+   ]
+  },
+  "quote": "postpartum sleep was significantly less than sleep before pregnancy (median decrease 0.9 hours, IQR -1.5 to -0.4 hours)"
+ },
+ {
+  "id": "C04",
+  "source": "mishra2024_awhs",
+  "signal": "sleep",
+  "window_weeks": [
+   0,
+   1
+  ],
+  "use": "context",
+  "claim": "In the first week after birth, total sleep is a median 4.8 h (IQR 4.0-5.6).",
+  "structured": {
+   "quantity": "absolute level",
+   "median": 4.8,
+   "q1": 4.0,
+   "q3": 5.6,
+   "unit": "h"
+  },
+  "quote": "total sleep duration decreased shortly after delivery (week 1, median 4.8, IQR 4.0−5.6 hours)"
+ },
+ {
+  "id": "C05",
+  "source": "mishra2024_awhs",
+  "signal": "hrv",
+  "window_weeks": [
+   -12,
+   0
+  ],
+  "use": "context",
+  "claim": "HRV falls from 39.9 ms before pregnancy to a third-trimester low of 29.9 ms, then rebounds in the last weeks of pregnancy.",
+  "structured": {
+   "quantity": "absolute level",
+   "pre": 39.9,
+   "third_trimester": 29.9,
+   "unit": "ms"
+  },
+  "quote": "Heart rate variability (HRV) decreased from pre-pregnancy (39.9 milliseconds, IQR 32.6–48.3 milliseconds), reaching a nadir in the third trimester (29.9 milliseconds, IQR 25.2–36.4 milliseconds), before rebounding in the last weeks of pregnancy"
+ },
+ {
+  "id": "C06",
+  "source": "mishra2024_awhs",
+  "signal": "sleep",
+  "window_weeks": [
+   0,
+   12
+  ],
+  "use": "context",
+  "claim": "Total sleep is 7.2 h before pregnancy and lowest postpartum, at 6.2 h.",
+  "structured": {
+   "quantity": "absolute level",
+   "pre": 7.2,
+   "postpartum": 6.2,
+   "unit": "h"
+  },
+  "quote": "Total sleep duration increased slightly in early pregnancy (pre-pregnancy 7.2 hours, IQR 6.7–7.7 hours; 1st trimester 7.4 hours, IQR 6.8–7.9 hours), with the lowest sleep duration postpartum (6.2 hours, IQR 5.4–6.8 hours)"
+ },
+ {
+  "id": "C07",
+  "source": "milan2025_scripps",
+  "signal": "rhr",
+  "window_weeks": [
+   0,
+   26
+  ],
+  "use": "stage",
+  "claim": "Resting heart rate drops below pre-pregnancy levels after birth and stabilises at about six months.",
+  "structured": {
+   "quantity": "direction",
+   "direction": "below reference",
+   "stabilises_week": 26
+  },
+  "quote": "dropping below pre-pregnancy levels postpartum before stabilising at six months"
+ },
+ {
+  "id": "C08",
+  "source": "milan2025_scripps",
+  "signal": "sleep",
+  "window_weeks": [
+   -40,
+   0
+  ],
+  "use": "context",
+  "claim": "Total sleep time rises in the first trimester and falls through the rest of pregnancy.",
+  "structured": {
+   "quantity": "direction"
+  },
+  "quote": "Total sleep time increased in the first trimester but decreased throughout the remainder of pregnancy."
+ },
+ {
+  "id": "C09",
+  "source": "rowan2022_whoop",
+  "signal": "hrv",
+  "window_weeks": [
+   -7,
+   12
+  ],
+  "use": "model",
+  "claim": "About 49 days before birth, HRV starts a steady rise and RHR a steady fall, continuing into the postpartum period (n = 18).",
+  "structured": {
+   "quantity": "timing",
+   "days_before_birth": 49
+  },
+  "quote": "at 49 days prior to birth there was a reversal of these indices with a steady increase in daily HRV (Est. = 0.38, P < 0.0001) and decrease in daily RHR (Est. = - 0.23, P < 0.0001), regardless of activity level, that continued into the postpartum period"
+ },
+ {
+  "id": "C10",
+  "source": "saarikko2020_iot",
+  "signal": "sleep",
+  "window_weeks": [
+   0,
+   4
+  ],
+  "use": "context",
+  "claim": "Sleep time shortens by about 1 hour (95% CI 39 min to 1.5 h) after delivery compared with the third trimester.",
+  "structured": {
+   "quantity": "postpartum minus third trimester",
+   "mean": -60,
+   "ci_low": -90,
+   "ci_high": -39,
+   "unit": "min",
+   "source_unit": "h and min",
+   "source_values": [
+    1,
+    39,
+    1.5
+   ]
+  },
+  "quote": "sleep time shortened an additional 1 hour (95% CI 39 minutes to 1.5 hours) after delivery (P<.001)"
+ },
+ {
+  "id": "C11",
+  "source": "saarikko2020_iot",
+  "signal": "rhr",
+  "window_weeks": [
+   0,
+   4
+  ],
+  "use": "context",
+  "claim": "Mean resting heart rate returns to its early-pregnancy level within the first postpartum month.",
+  "structured": {
+   "quantity": "direction",
+   "direction": "returns to early pregnancy level"
+  },
+  "quote": "The mean resting heart rate increased toward the third trimester and returned to the early pregnancy level during the postpartum period."
+ },
+ {
+  "id": "C12",
+  "source": "saarikko2020_iot",
+  "signal": "all",
+  "window_weeks": [
+   0,
+   4
+  ],
+  "use": "context",
+  "claim": "In the first postpartum month only 54-57% of possible days had valid wristband data.",
+  "structured": {
+   "quantity": "data completeness",
+   "activity_pct": 54,
+   "sleep_pct": 57
+  },
+  "quote": "During the postpartum period, a median of 15 (range 0-25) days (54% of possible monitoring days) of valid physical activity data and 16 (range 0-27) days (57% of possible monitoring days) of valid sleep data were available."
+ },
+ {
+  "id": "C13",
+  "source": "montgomerydowns2010_sleep",
+  "signal": "sleep",
+  "window_weeks": [
+   2,
+   16
+  ],
+  "use": "context",
+  "claim": "By actigraphy, nocturnal sleep time is about 7.2 h and does not change across postpartum weeks 2-16.",
+  "structured": {
+   "quantity": "absolute level",
+   "mean": 7.2,
+   "sd": 0.95,
+   "unit": "h"
+  },
+  "quote": "Maternal nocturnal sleep time was 7.2 (SD ± 0.95) hours and did not change significantly across postpartum weeks 2 through 16."
+ },
+ {
+  "id": "C14",
+  "source": "montgomerydowns2010_sleep",
+  "signal": "sleep_efficiency",
+  "window_weeks": [
+   2,
+   16
+  ],
+  "use": "future",
+  "claim": "Sleep efficiency improves from 79.7% at week 2 to 90.2% at week 16 as fragmentation falls.",
+  "structured": {
+   "quantity": "absolute level",
+   "week2": 79.7,
+   "week16": 90.2,
+   "unit": "%"
+  },
+  "quote": "Maternal sleep efficiency did improve across weeks 2 (79.7%; SD ± 5.5) through 16 (90.2%; SD ± 3.5)"
+ },
+ {
+  "id": "C15",
+  "source": "adaimi2025_oura",
+  "signal": "sleep",
+  "window_weeks": [
+   0,
+   1
+  ],
+  "use": "context",
+  "claim": "At birth, sleep duration reaches its minimum and night-time wake exceeds 3 SD above the pre-pregnancy baseline.",
+  "structured": {
+   "quantity": "deviation from baseline",
+   "wake_sd_above": 3
+  },
+  "quote": "At birth, time in bed and wakefulness peaked, and sleep duration reached its minimum, with nighttime wake exceeding 3 SDs above baseline."
+ },
+ {
+  "id": "C16",
+  "source": "adaimi2025_oura",
+  "signal": "rhr",
+  "window_weeks": [
+   -40,
+   0
+  ],
+  "use": "context",
+  "claim": "Heart rate peaks about +10 bpm above baseline at gestational week 32, and HRV falls by more than 15 ms.",
+  "structured": {
+   "quantity": "deviation from baseline",
+   "rhr_peak_bpm": 10,
+   "rhr_peak_week": 32,
+   "hrv_drop_ms": 15
+  },
+  "quote": "Heart rate (HR) increased steadily, peaking at +10 bpm above baseline at week 32, while HR variability declined by >15 milliseconds in a mirrored pattern."
+ },
+ {
+  "id": "C17",
+  "source": "adaimi2025_oura",
+  "signal": "all",
+  "window_weeks": [
+   -48,
+   -40
+  ],
+  "use": "method",
+  "claim": "A large Oura analysis used an 8-week pre-pregnancy window as baseline.",
+  "structured": {
+   "quantity": "baseline window",
+   "weeks": 8
+  },
+  "quote": "Oura biobehavioral data were analyzed across a 64-week window encompassing 8 weeks prepregnancy, through pregnancy, and post partum"
+ },
+ {
+  "id": "C18",
+  "source": "hurwitz2024_aou_ppd",
+  "signal": "all",
+  "window_weeks": null,
+  "use": "need",
+  "claim": "The All of Us Fitbit study of postpartum depression included fewer than 20 women with PPD and 39 without.",
+  "structured": {
+   "quantity": "sample size",
+   "ppd": "<20",
+   "no_ppd": 39
+  },
+  "quote": "Patient cohorts of women with valid Fitbit data who gave birth included <20 with PPD and 39 without PPD."
+ },
+ {
+  "id": "C19",
+  "source": "hurwitz2025_weartime",
+  "signal": "all",
+  "window_weeks": null,
+  "use": "need",
+  "claim": "Postpartum depression affects 1 in 7 women after childbirth.",
+  "structured": {
+   "quantity": "prevalence",
+   "value": "1 in 7"
+  },
+  "quote": "Postpartum depression (PPD) is a mood disorder affecting 1 in 7 women after childbirth"
+ },
+ {
+  "id": "C20",
+  "source": "hurwitz2025_weartime",
+  "signal": "all",
+  "window_weeks": [
+   0,
+   52
+  ],
+  "use": "limitation",
+  "claim": "Women with PPD wore their Fitbit on more postpartum days (69.9%) than women without (50%), so missing data may not be random.",
+  "structured": {
+   "quantity": "wear time",
+   "ppd_pct": 69.9,
+   "no_ppd_pct": 50
+  },
+  "quote": "females in the PPD cohort wore their Fitbits more than those in non-PPD cohort during the postpartum (PPD cohort: mean 69.9%, 95% CI 42.7%-97%; non-PPD cohort: mean 50%, 95% CI 25.5%-74.4%; P=.02)"
+ },
+ {
+  "id": "C21",
+  "source": "moddeepstein2023_aou_hr",
+  "signal": "rhr",
+  "window_weeks": [
+   -40,
+   0
+  ],
+  "use": "context",
+  "claim": "In 89 All of Us women, Fitbit heart rate peaked in the first trimester (+6%) and third trimester (+15%).",
+  "structured": {
+   "quantity": "relative change",
+   "t1_pct": 6,
+   "t3_pct": 15
+  },
+  "quote": "During pregnancy, distinct peaks in heart rate occurred during the first trimester (6% increase) and third trimester (15% increase)."
+ },
+ {
+  "id": "C22",
+  "source": "singhsolorzano2026_hrv_ppd",
+  "signal": "hrv",
+  "window_weeks": [
+   0,
+   78
+  ],
+  "use": "future",
+  "claim": "Greater HRV recovery by 1 month postpartum showed a trend-level association with fewer depressive symptoms at 18 months (n = 19).",
+  "structured": {
+   "quantity": "association",
+   "b": -2.19,
+   "p": 0.053,
+   "n": 19
+  },
+  "quote": "Greater vmHRV recovery showed a trend-level inverse association with long-term depressive symptoms (b = -2.19, SE = 1.11, p = 0.053)."
+ },
+ {
+  "id": "C23",
+  "source": "sun2026_review",
+  "signal": "all",
+  "window_weeks": null,
+  "use": "scope",
+  "claim": "Current evidence does not support using mobile sensing for perinatal mental health screening or clinical decisions.",
+  "structured": {
+   "quantity": "evidence status"
+  },
+  "quote": "current evidence does not yet support clinical screening or decision-making"
+ },
+ {
+  "id": "C24",
+  "source": "tikotzky2022_sleep",
+  "signal": "sleep",
+  "window_weeks": [
+   13,
+   78
+  ],
+  "use": "limitation",
+  "claim": "Maternal and infant night waking are strongly linked, especially in the first 6 months, so maternal sleep partly reflects the infant.",
+  "structured": {
+   "quantity": "association",
+   "strongest_until_months": 6
+  },
+  "quote": "The results suggest that infant and maternal sleep are strongly intertwined, especially during the first 6 months."
+ }
+]

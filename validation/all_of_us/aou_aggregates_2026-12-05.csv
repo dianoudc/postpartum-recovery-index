@@ -1,0 +1,27 @@
+measure,signal,n,median,q25,q75,unit
+count: births_in_table,,560,,,,births
+count: births_with_12wk_postpartum_fitbit,,40,,,,births
+count: births_with_6mo_prepregnancy_fitbit,,20,,,,births
+count: births_analysed,,20,,,,births
+B half-time (weeks),rhr,20,6.226,1.956,15.466,weeks
+B settles at a new level,rhr,<20 or cell <20 (suppressed),,,,%
+B distance from own reference at week 12,rhr,<20 (suppressed),,,,"SD, + = worse"
+"E hidden gap at week 12: outside own range, rolling average says normal",rhr,<20 or cell <20 (suppressed),,,,%
+B distance from own reference at week 26,rhr,<20 (suppressed),,,,"SD, + = worse"
+"E hidden gap at week 26: outside own range, rolling average says normal",rhr,<20 or cell <20 (suppressed),,,,%
+C half-time change when 20% of weeks dropped,rhr,20,0.085,0.046,0.19,fraction
+"D change from own reference, weeks 0-12",rhr,20,-2.325,-5.433,-0.063,bpm
+D published cohort (Apple Women's Health Study) weeks 0-12,rhr,757,-3.0,-6.0,0.0,bpm
+F matched-peer reference error (own reference hidden),rhr,20,0.989,0.533,2.088,SD
+F provisional end-of-record reference error,rhr,<20 (suppressed),,,,SD
+B half-time (weeks),sleep,20,5.554,2.237,80.535,weeks
+B settles at a new level,sleep,<20 or cell <20 (suppressed),,,,%
+B distance from own reference at week 12,sleep,20,0.187,-0.263,0.881,"SD, + = worse"
+"E hidden gap at week 12: outside own range, rolling average says normal",sleep,<20 or cell <20 (suppressed),,,,%
+B distance from own reference at week 26,sleep,20,0.215,0.131,0.549,"SD, + = worse"
+"E hidden gap at week 26: outside own range, rolling average says normal",sleep,20,0,,,%
+C half-time change when 20% of weeks dropped,sleep,20,0.086,0.038,0.236,fraction
+"D change from own reference, weeks 0-12",sleep,20,-21.25,-84.0,-3.0,min
+D published cohort (Apple Women's Health Study) weeks 0-12,sleep,757,-54.0,-90.0,-24.0,min
+F matched-peer reference error (own reference hidden),sleep,20,0.295,0.115,0.448,SD
+F provisional end-of-record reference error,sleep,20,0.384,0.195,0.602,SD

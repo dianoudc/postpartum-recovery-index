@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppresilience"
+version = "1.0.0"
+description = "Postpartum recovery measured against a woman's own pre-pregnancy normal (research tool, not a diagnostic)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.1", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+claude = ["anthropic"]
+notebooks = ["jupyter", "nbconvert"]
+
+[project.scripts]
+ppresilience-report = "ppresilience.report:main"
+
+[tool.setuptools]
+packages = ["ppresilience"]
+
+[tool.setuptools.package-data]
+ppresilience = []

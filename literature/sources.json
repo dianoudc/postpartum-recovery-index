@@ -1,0 +1,86 @@
+{
+  "mishra2024_awhs": {
+    "citation": "Mishra A, Park J, Shapiro I, et al. Trends in sensor-based health metrics during and after pregnancy: descriptive data from the Apple Women's Health Study. AJOG Glob Rep. 2024;4(4):100388.",
+    "pmid": "39296604", "doi": "10.1016/j.xagr.2024.100388", "pmcid": "PMC11408385",
+    "device": "Apple Watch", "n": "757 pregnancies, 733 participants",
+    "text_scope": "abstract + full-text Results paragraph 'Health metrics aligned by delivery' (PMC)",
+    "text": "A total of 757 pregnancies from 733 participants were included. Resting heart rate (RHR) increased across pregnancy, peaking in the third trimester (pre-pregnancy median RHR 65.0 beats per minute [BPM], interquartile range [IQR] 60.0–70.2 B.M. third trimester median RHR 75.5 B.M. IQR 69.0–82.0 B.M., with a decrease prior to delivery and nadir postpartum (postpartum median RHR 62.0 B.M. IQR 57.0–66.0 B.M.. Heart rate variability (HRV) decreased from pre-pregnancy (39.9 milliseconds, IQR 32.6–48.3 milliseconds), reaching a nadir in the third trimester (29.9 milliseconds, IQR 25.2–36.4 milliseconds), before rebounding in the last weeks of pregnancy. Measures of activity, such as exercise minutes, stand minutes, step count and Cardio Fitness were all decreased in each trimester compared to pre-pregnancy, with their nadirs postpartum. Total sleep duration increased slightly in early pregnancy (pre-pregnancy 7.2 hours, IQR 6.7–7.7 hours; 1st trimester 7.4 hours, IQR 6.8–7.9 hours), with the lowest sleep duration postpartum (6.2 hours, IQR 5.4–6.8 hours). [...] The RHR and WHR are significantly lower postpartum than pre-pregnancy (RHR median 3.0 BPM lower, IQR -6 to 0) BPM, WHR median 2.2 BPM lower, IQR -6.8 to 2.5 B.M.. (Table 3) The pattern of HRV demonstrates a nadir 10 weeks before delivery (median 28.5, IQR 24.3−35 milliseconds) and subsequent rise prior to delivery, and is higher postpartum than pre-pregnancy (HRV median 2.0 milliseconds higher, IQR -1.9 to 6.9 milliseconds). (Table 3) [...] Similarly, total sleep duration decreased shortly after delivery (week 1, median 4.8, IQR 4.0−5.6 hours), and postpartum sleep was significantly less than sleep before pregnancy (median decrease 0.9 hours, IQR -1.5 to -0.4 hours) (Table 3) [...] Postpartum: 1 day to 12 weeks after end of pregnancy."
+  },
+  "milan2025_scripps": {
+    "citation": "Milan G, Ariniello L, Baca-Motes K, et al. Association between wearable sensor signals and expected hormonal changes in pregnancy. EBioMedicine. 2025;119:105888.",
+    "pmid": "40876228", "doi": "10.1016/j.ebiom.2025.105888", "pmcid": "PMC12410205",
+    "device": "Apple, Garmin or Fitbit (own device)", "n": "99 live-birth pregnancies",
+    "text_scope": "abstract",
+    "text": "Self-reported survey responses and wearable sensor data were collected from 99 participants who experienced a live birth pregnancy, from three months pre-pregnancy to six months postpartum. Key outcomes included changes in resting heart rate (RHR), physical activity, and sleep patterns, analysed in relation to expected hormonal fluctuations during pregnancy. FINDINGS: In live birth pregnancies, RHR initially decreased between weeks 5-9, followed by a steady increase until 8-9 weeks before delivery, then declined until birth, dropping below pre-pregnancy levels postpartum before stabilising at six months. Total sleep time increased in the first trimester but decreased throughout the remainder of pregnancy. A strong correlation was observed between RHR fluctuations and pregnancy-induced hormonal changes (R^2^ = 0.93)."
+  },
+  "rowan2022_whoop": {
+    "citation": "Rowan SP, Lilly CL, Claydon EA, Wallace J, Merryman K. Monitoring one heart to help two: heart rate variability and resting heart rate using wearable technology in active women across the perinatal period. BMC Pregnancy Childbirth. 2022;22(1):887.",
+    "pmid": "36451120", "doi": "10.1186/s12884-022-05183-z", "pmcid": "PMC9710029",
+    "device": "WHOOP strap", "n": "18 women",
+    "text_scope": "abstract",
+    "text": "A total of 18 healthy women participated in a prospective cohort study of HRV and RHR while wearing a WHOOP® strap prior to conception, throughout pregnancy, and into postpartum. [...] Eighteen women were followed for an average of 405.8 days (SD = 153). Minutes of logged daily activity decreased from 28 minutes pre-pregnancy to 14 minutes by third trimester. A steady decrease in daily HRV and increase in daily RHR were generally seen during pregnancy (HRV Est. = - 0.10, P < 0.0001; RHR Est. = 0.05, P < 0.0001). The effect was moderated by activity minutes for both HRV and RHR. However, at 49 days prior to birth there was a reversal of these indices with a steady increase in daily HRV (Est. = 0.38, P < 0.0001) and decrease in daily RHR (Est. = - 0.23, P < 0.0001), regardless of activity level, that continued into the postpartum period."
+  },
+  "saarikko2020_iot": {
+    "citation": "Saarikko J, Niela-Vilen H, Ekholm E, et al. Continuous 7-Month Internet of Things-Based Monitoring of Health Parameters of Pregnant and Postpartum Women: Prospective Observational Feasibility Study. JMIR Form Res. 2020;4(7):e12417.",
+    "pmid": "32706696", "doi": "10.2196/12417", "pmcid": "PMC7414406",
+    "device": "smart wristband", "n": "20 nulliparous women",
+    "text_scope": "abstract",
+    "text": "During the postpartum period, a median of 15 (range 0-25) days (54% of possible monitoring days) of valid physical activity data and 16 (range 0-27) days (57% of possible monitoring days) of valid sleep data were available. Physical activity decreased from the second trimester to the third trimester by a mean of 1793 (95% CI 1039-2548) steps per day (P<.001). The decrease continued by a mean of 1339 (95% CI 474-2205) steps to the postpartum period (P=.004). Sleep during pregnancy also decreased from the second trimester to the third trimester by a mean of 20 minutes (95% CI -0.7 to 42 minutes; P=.06) and sleep time shortened an additional 1 hour (95% CI 39 minutes to 1.5 hours) after delivery (P<.001). The mean resting heart rate increased toward the third trimester and returned to the early pregnancy level during the postpartum period."
+  },
+  "montgomerydowns2010_sleep": {
+    "citation": "Montgomery-Downs HE, Insana SP, Clegg-Kraynok MM, Mancini LM. Normative longitudinal maternal sleep: the first 4 postpartum months. Am J Obstet Gynecol. 2010;203(5):465.e1-7.",
+    "pmid": "20719289", "doi": "10.1016/j.ajog.2010.06.057", "pmcid": "PMC2975741",
+    "device": "wrist actigraphy", "n": "50 mothers (weeks 2-13), 24 (weeks 9-16)",
+    "text_scope": "abstract",
+    "text": "Sleep was objectively measured using continuous wrist actigraphy. This was a longitudinal, field-based assessment of nocturnal sleep during postpartum weeks 2 through 16. Fifty mothers participated during postpartum weeks 2 through 13; 24 participated during postpartum weeks 9 through 16. RESULTS: Maternal nocturnal sleep time was 7.2 (SD ± 0.95) hours and did not change significantly across postpartum weeks 2 through 16. Maternal sleep efficiency did improve across weeks 2 (79.7%; SD ± 5.5) through 16 (90.2%; SD ± 3.5) as a function of decreased sleep fragmentation across weeks 2 (21.7; SD ± 5.2) through 16 (12.8; SD ± 3.3)."
+  },
+  "adaimi2025_oura": {
+    "citation": "Adaimi R, Thigpen N, Clausel A, Gotlieb N, Patel K, de Zambotti M. Temporal Trajectories in Sleep, Temperature Trends, Cardiorespiratory, and Activity Metrics Measured via Oura Ring During Pregnancy: Large-Scale Observational Analysis. JMIR Mhealth Uhealth. 2025;13:e80213.",
+    "pmid": "40996267", "doi": "10.2196/80213", "pmcid": "PMC12603580",
+    "device": "Oura ring", "n": "10,318 pregnancies",
+    "text_scope": "abstract",
+    "text": "Retrospective observational analysis of pregnancies from a sample of 10,318 and 18- to 51-year-old female Oura Ring users (324 preterm births, 5039 term births, 4955 pregnancies ending in loss before 20 weeks of gestation). Oura biobehavioral data were analyzed across a 64-week window encompassing 8 weeks prepregnancy, through pregnancy, and post partum, via generalized estimating equation (GEE) statistical modeling. [...] At birth, time in bed and wakefulness peaked, and sleep duration reached its minimum, with nighttime wake exceeding 3 SDs above baseline. [...] Heart rate (HR) increased steadily, peaking at +10 bpm above baseline at week 32, while HR variability declined by >15 milliseconds in a mirrored pattern."
+  },
+  "hurwitz2024_aou_ppd": {
+    "citation": "Hurwitz E, Butzin-Dozier Z, Master H, et al. Harnessing Consumer Wearable Digital Biomarkers for Individualized Recognition of Postpartum Depression Using the All of Us Research Program Data Set: Cross-Sectional Study. JMIR Mhealth Uhealth. 2024;12:e54622.",
+    "pmid": "38696234", "doi": "10.2196/54622", "pmcid": "PMC11099816",
+    "device": "Fitbit (All of Us)", "n": "<20 with PPD, 39 without",
+    "text_scope": "abstract",
+    "text": "Using the All of Us Research Program Registered Tier v6 data set, we performed computational phenotyping of women with and without PPD following childbirth. Intraindividual ML models were developed using digital biomarkers from Fitbit to discern between prepregnancy, pregnancy, postpartum without depression, and postpartum with depression (ie, PPD diagnosis) periods. [...] Patient cohorts of women with valid Fitbit data who gave birth included <20 with PPD and 39 without PPD."
+  },
+  "hurwitz2025_weartime": {
+    "citation": "Hurwitz E, Meltzer-Brody S, Butzin-Dozier Z, Patel RC, Elhadad N, Haendel MA. Unlocking the Potential of Wear Time of a Wearable Device to Enhance Postpartum Depression Screening and Detection: Cross-Sectional Study. JMIR Form Res. 2025;9:e67585.",
+    "pmid": "40409746", "doi": "10.2196/67585", "pmcid": "PMC12144471",
+    "device": "Fitbit (All of Us)", "n": "not stated in abstract",
+    "text_scope": "abstract",
+    "text": "Postpartum depression (PPD) is a mood disorder affecting 1 in 7 women after childbirth that is often underscreened and underdetected. [...] Our findings showed a strong trend, although nonsignificant after multiple testing correction, that females in the PPD cohort wore their Fitbits more than those in non-PPD cohort during the postpartum (PPD cohort: mean 69.9%, 95% CI 42.7%-97%; non-PPD cohort: mean 50%, 95% CI 25.5%-74.4%; P=.02) and PPD periods (PPD cohort: mean 66.6%, 95% CI 37.9%-95.3%; non-PPD cohort: mean 46.4%, 95% CI 20.5%-72.2%; P=.02)."
+  },
+  "moddeepstein2023_aou_hr": {
+    "citation": "Modde Epstein C, McCoy TP. Linking Electronic Health Records With Wearable Technology From the All of Us Research Program. J Obstet Gynecol Neonatal Nurs. 2023;52(2):139-149.",
+    "pmid": "36702164", "doi": "10.1016/j.jogn.2022.12.003",
+    "device": "Fitbit (All of Us)", "n": "89 women",
+    "text_scope": "abstract",
+    "text": "Women (N = 89) who had a birth or length of gestation code in the EHR and at least 60 days of Fitbit heart rate data during pregnancy. [...] An average of 330 days (SD = 112) of Fitbit heart rate data (29,392 days) were available from participants. During pregnancy, distinct peaks in heart rate occurred during the first trimester (6% increase) and third trimester (15% increase)."
+  },
+  "singhsolorzano2026_hrv_ppd": {
+    "citation": "Singh Solorzano C, Spinoni M, Faraglia S, Grano C. The role of change in peripartum heart rate variability in the prediction of depressive symptoms 18 months after childbirth: a follow-up study. J Psychiatr Res. 2026;197:143-151.",
+    "pmid": "41780443", "doi": "10.1016/j.jpsychires.2026.02.054",
+    "device": "smartphone camera HRV", "n": "19 women",
+    "text_scope": "abstract",
+    "text": "Nineteen women were evaluated during pregnancy (T1), and 1-month (T2) and 18-month (T3) postpartum. [...] Higher prepartum depressive symptoms were associated with higher depressive symptoms at 18 months postpartum (b = 0.58, SE = 0.15, p < 0.001). Greater vmHRV recovery showed a trend-level inverse association with long-term depressive symptoms (b = -2.19, SE = 1.11, p = 0.053). Importantly, vmHRV recovery significantly moderated the longitudinal association between antenatal and postpartum depressive symptoms (b = -0.41, SE = 0.20, p = 0.039)."
+  },
+  "sun2026_review": {
+    "citation": "Sun Y, Che K, Lantta T, Axelin A, Azimi I, Liljeberg P. Perinatal Mental Health Detection and Prediction Using Mobile Sensing Data: Systematic Review. JMIR Ment Health. 2026;13:e101677.",
+    "pmid": "42789770", "doi": "10.2196/101677", "pmcid": "PMC13614507",
+    "device": "review", "n": "10 studies",
+    "text_scope": "abstract",
+    "text": "The initial and supplementary searches yielded 1952 unique records after deduplication, of which 10 studies met the inclusion criteria. [...] Methodological quality was limited, with 80% (12/15) of PROBAST+AI assessment units rated as having high overall quality concern or risk of bias, mainly due to small samples, limited validation, inadequate handling of missing data, and potential overfitting in the analysis domain. CONCLUSIONS: Mobile sensing shows preliminary potential for perinatal mental health assessment, but current evidence does not yet support clinical screening or decision-making, and independent external validation in perinatal populations is currently lacking."
+  },
+  "tikotzky2022_sleep": {
+    "citation": "Tikotzky L, Bar-Shachar Y, Volkovich E, Meiri G, Bar-Kalifa E. A longitudinal study of the links between maternal and infant nocturnal wakefulness. Sleep Health. 2022;8(1):31-38.",
+    "pmid": "34702683", "doi": "10.1016/j.sleh.2021.09.003",
+    "device": "actigraphy + diaries", "n": "191 at 3 months",
+    "text_scope": "abstract",
+    "text": "Maternal and infant nocturnal wakefulness were assessed with actigraphy and sleep diaries at home for 5 nights, at 3 (N = 191), 6 (N = 178), 12 (N = 155), and 18 (N = 135) months postpartum. [...] Trajectory analyses demonstrated that the strength of these relations decreased linearly from 3 to 18 months. [...] The results suggest that infant and maternal sleep are strongly intertwined, especially during the first 6 months."
+  }
+}
